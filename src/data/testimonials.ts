@@ -44,6 +44,16 @@ export const testimonials: Testimonial[] = [
     github: "https://github.com/andrewjamesford",
   },
   {
+    name: "Munish Kumar",
+    role: "Intern",
+    company: "Checkmate",
+    quote:
+      "I had a great experience working with Rodrigo during my software development internship at Checkmate. He was always approachable and willing to share his technical knowledge. His guidance, patience and support helped me understand the codebase, work through technical challenges and improve my development skills. I really appreciated his time and encouragement throughout the internship. Thank you, Rodrigo!",
+    photo: "/images/testimonials/Munish-Kumar.jpg",
+    linkedin: "https://github.com/munishk686",
+    github: "https://github.com/munishk686",
+  },
+  {
     name: "Daniele Costa",
     role: "UX Designer",
     quote:
