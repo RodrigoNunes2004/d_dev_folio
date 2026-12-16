@@ -60,5 +60,6 @@ export const testimonials: Testimonial[] = [
       "It was a pleasure working with Rodrigo during his placement at Checkmate through Mission Ready HQ. Rodrigo demonstrated a proactive approach to learning, a genuine interest in understanding the business requirements behind the technical work, and a willingness to take on feedback. He worked well collaboratively and approached challenges with a positive attitude. I would happily recommend Rodrigo to a team looking for a motivated and enthusiastic developer.",
     photo: "/images/testimonials/NicoleGunn.png",
     linkedin: "https://www.linkedin.com/in/nicole-gunn-web-dev/",
+    github: "https://github.com/nicolegunn",
   },
 ];
