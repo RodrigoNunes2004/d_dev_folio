@@ -12,7 +12,7 @@ const AboutSection = () => {
         navigator.userAgent
       );
 
-    const resumePath = "/Rodrigo_De_Fraga_Nunes_Mission_1_Professional_CV.pdf";
+    const resumePath = "/Rodrigo_De_Fraga_Nunes_Professional_Master_CV_V6(1).pdf";
 
     if (isMobile) {
       // On mobile, open PDF in new tab
@@ -21,7 +21,7 @@ const AboutSection = () => {
       // On desktop, trigger download
       const link = document.createElement("a");
       link.href = resumePath;
-      link.download = "Rodrigo_De_Fraga _Nunes_Mission_1_Professional_CV.pdf";
+      link.download = "Rodrigo_De_Fraga _Nunes_Professional_Master_CV_V6(1).pdf";
       link.target = "_blank";
       document.body.appendChild(link);
       link.click();
