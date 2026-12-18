@@ -73,8 +73,8 @@ const additionalWebApplications: WebApplicationProject[] = [
     image: caterCalcProImg,
     tags: ["React", "Vite", "TypeScript", "PostgreSQL", "Authentication"],
     type: "Full Stack",
-    demo: "https://cater-calc-pro.vercel.app/",
-    code: "https://github.com/RodrigoNunes2004/caterCalcPro.git",
+    demo: "https://cater-calc-pro-version-2.vercel.app/",
+    code: "https://github.com/RodrigoNunes2004/CaterCalcProVersion-2.git",
   },
   {
     title: "Banking System",
